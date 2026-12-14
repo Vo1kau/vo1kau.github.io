@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090714">
+<title>Voikau ✦ Зимняя ночь</title>
+<link rel="preload" href="media/portrait.png" as="image">
+<link rel="icon" href="media/avatar.jpg">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports":{"three":"./lib/three/build/three.module.js","three/addons/":"./lib/three/examples/jsm/"}}
+</script>
+<script defer src="./lib/gsap/dist/gsap.min.js"></script>
+<script defer src="./lib/gsap/dist/ScrollTrigger.min.js"></script>
+<script defer src="./lib/lenis/dist/lenis.min.js"></script>
+<script defer src="portrait.js"></script><script defer src="main.js"></script>
+</head>
+<body>
+<div id="world" aria-hidden="true"></div>
+<div id="intro" hidden><audio id="score" preload="auto" src="media/flight.mp3"></audio><div id="introTitle">Voikau</div>
+<button id="unmute">Включить звук</button><button id="skip">Пропустить ↗</button><div id="progress"></div></div>
+<header><a href="#home" class="brand">V<span>✦</span></a>
+<nav><a href="#links">Связь</a><a href="#projects">Проекты</a><a href="#bio">Био</a></nav>
+<button id="music" class="glass" aria-pressed="false" aria-label="Музыка"><i></i><i></i><i></i><i></i><i></i></button></header>
+<audio loop preload="none" src="media/ambient.mp3"></audio>
+<main>
+<section id="home">
+<img class="akane" src="media/portrait.png" alt="Аканэ Курокава в зимнем ущелье" fetchpriority="high">
+<button id="pendant" aria-label="Раскачать аватарку"><img src="media/avatar.jpg" alt="Voikau"></button>
+<div class="identity"><h1>Voikau</h1><a href="https://t.me/Vo1kau" class="handle"><span>✦</span> @Vo1kau <span>✦</span></a></div>
+<div class="foot"><button id="replay">▷　 Интро</button><a href="#links">Листай вниз ↓</a><button id="snow">Снег　✳</button></div>
+</section>
+<section id="links" class="page">
+<small>01　 /　 Контакты</small><h2>На связи</h2>
+<div class="grid">
+<a class="glass tile" href="https://t.me/Vo1kau"><span>01　 /　 Личное</span><strong>Telegram</strong>@Vo1kau</a>
+<a class="glass tile" href="https://discord.com/users/1341011428852629592"><span>02　 /　 Профиль</span><strong>Discord</strong>Voikau</a>
+<a class="glass tile" href="https://t.me/Vo1kau_revoke_agent"><span>03　 /　 Дворецкий</span><strong>Revoke</strong>Telegram Business</a>
+<a class="glass tile" href="https://t.me/Vo1kau_help_bot"><span>04　 /　 Анонимно</span><strong>Help</strong>Написать через бота</a>
+</div></section>
+<section id="projects" class="page split">
+<div><small>02　 /　 Проекты</small><h2>Vo1kau<br>Revoke</h2>
+<p>Мой «Дворецкий» для Telegram Business. Показывает изменения сообщений, отвечает за меня, когда я занят, и помогает следить за порядком в группах.</p>
+<a class="action" href="https://t.me/Vo1kau_revoke_agent">Открыть Revoke　↗</a></div>
+<div id="terminal" class="glass" tabindex="0">
+<div class="top">✦　 Дворецкий <span>Демо</span></div>
+<pre id="output">Выбери команду</pre>
+<div class="commands"><button>.away</button><button>.stats</button><button>.timer</button></div></div>
+</section>
+<section class="page split" id="help"><div class="glass note"><small>Анонимное сообщение</small><p>«Привет! Есть идея для новой команды. Можно рассказать?»</p><span>Пример сообщения　✧</span></div>
+<div><small>02.2　 /　 Обратная связь</small><h2>Vo1kau Help</h2><p>Если не хочется писать с личного аккаунта, оставь вопрос или предложение через моего анонимного бота.</p><a class="action" href="https://t.me/Vo1kau_help_bot">Написать анонимно　↗</a></div></section>
+<section id="bio" class="page split" aria-labelledby="bio-title">
+<div class="bio-title"><small>03　 /　 Обо мне</small>
+<h2 id="bio-title">Я создаю вещи, которые работают <em>тихо.</em></h2></div>
+<div class="bio-copy">
+<p>Мой профиль — автоматизация, локальные нейросети и цифровой опсек. Пишу ботов с глубоким логированием изменений и удалений, собираю кастомные визуальные моды и локальные сервисы. Не признаю полумер: если система существует, значит, её можно понять, разобрать и перенастроить под себя.</p>
+<p>Мой ритм — ночь и тишина. Люблю чистую архитектуру, строгую логику и решения, которые не требуют лишних слов. Всё остальное — шум.</p>
+<aside class="glass"><b>Мой единственный аккаунт</b><a href="https://t.me/Vo1kau">@Vo1kau ↗</a>
+<p>У меня нет помощников и замов. Если кто-то пишет от моего имени, это мошенник.</p></aside></div>
+</section>
+</main>
+<footer>Voikau　✦　2026 <span>Аканэ Курокава · фан-арт</span> <a href="#home">Наверх ↑</a></footer>
+</body></html>
+
+
